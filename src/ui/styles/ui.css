@@ -1,0 +1,97 @@
+/* UI overlay styles - dark theme, semi-transparent */
+
+.ui-screen {
+  position: fixed;
+  background: rgba(10, 10, 15, 0.9);
+  border: 1px solid rgba(100, 100, 120, 0.4);
+  color: #ccc;
+  font: 13px/1.5 'Courier New', monospace;
+  padding: 16px;
+  border-radius: 4px;
+  z-index: 200;
+  pointer-events: auto;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+.ui-screen h2 {
+  color: #eee;
+  font-size: 15px;
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(100, 100, 120, 0.3);
+}
+
+.ui-screen .close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  cursor: pointer;
+  color: #888;
+  font-size: 16px;
+}
+.ui-screen .close-btn:hover { color: #fff; }
+
+.ui-screen table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.ui-screen td, .ui-screen th {
+  padding: 4px 8px;
+  text-align: left;
+  border-bottom: 1px solid rgba(60, 60, 70, 0.3);
+}
+.ui-screen th { color: #999; font-weight: normal; }
+
+.ui-screen input, .ui-screen select {
+  background: rgba(30, 30, 40, 0.8);
+  border: 1px solid rgba(80, 80, 100, 0.5);
+  color: #ccc;
+  padding: 4px 8px;
+  font: 12px monospace;
+  border-radius: 2px;
+}
+
+.ui-screen button {
+  background: rgba(60, 100, 160, 0.6);
+  border: 1px solid rgba(80, 120, 180, 0.5);
+  color: #ddd;
+  padding: 6px 14px;
+  font: 12px monospace;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.ui-screen button:hover {
+  background: rgba(80, 120, 180, 0.7);
+}
+
+/* HUD */
+#hud {
+  position: fixed;
+  top: 8px;
+  right: 8px;
+  color: #aaa;
+  font: 12px/1.4 monospace;
+  z-index: 150;
+  pointer-events: none;
+  text-align: right;
+}
+#hud .money { color: #4f4; font-size: 16px; }
+
+/* Chat */
+#chat-screen {
+  bottom: 8px;
+  left: 8px;
+  width: 350px;
+  max-height: 200px;
+}
+#chat-screen .messages {
+  max-height: 140px;
+  overflow-y: auto;
+  margin-bottom: 8px;
+}
+#chat-screen .msg { margin: 2px 0; }
+#chat-screen .msg-name { color: #8af; }
+#chat-screen input {
+  width: calc(100% - 16px);
+}

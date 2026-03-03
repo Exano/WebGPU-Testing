@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trading Simulator</title>
+  <link rel="stylesheet" href="/ui.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #0a0a0a; }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    #status {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      color: #aaa;
+      font: 14px/1.4 monospace;
+      z-index: 100;
+      pointer-events: none;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+    }
+    #status.ready { color: #4f4; }
+    #status.error { color: #f44; }
+  </style>
+</head>
+<body>
+  <canvas id="webgpu-canvas"></canvas>
+  <div id="status">Initializing...</div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
